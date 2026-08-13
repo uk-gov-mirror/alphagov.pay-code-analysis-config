@@ -1,3 +1,5 @@
+> As of August 2026 this repository is no longer maintained by the GOV.UK Pay team.
+
 # pay-code-analysis-config
 Configuration files for code analysis tools used on GOV.UK Pay repositories
 
